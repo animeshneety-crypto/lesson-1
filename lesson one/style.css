@@ -1,0 +1,28 @@
+body {text-align: center;
+
+}
+:root{
+    --color-phone:#d0f2ee;
+    --color-ipad :#f2d0e6;
+    --color-laptop:#d0d9f2;
+    --color-desktop:#f1f2d0;
+}
+@media screen and (min-width:500px)
+{body{
+background-color:var(--color-phone);
+}}
+
+@media screen and (min-width:768px)
+{body{
+background-color:var(--color-ipad);
+}}
+
+@media screen and (min-width:1120px)
+{body{
+background-color:var(--color-laptop);
+}}
+
+@media screen and (min-width:1500px)
+{body{
+background-color:var(--color-desktop);
+}}
